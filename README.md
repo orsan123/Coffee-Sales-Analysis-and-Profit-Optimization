@@ -1,10 +1,20 @@
 # Coffee Sales Analysis & Profit Optimization
 
-## Overview
+## 1) Overview
 
 This project analyzes coffee sales data to improve profitability through product-level analysis and product-mix optimization. Products were segmented by demand and margin to identify profit drivers, repricing opportunities, and weak performers. Strategic product removal and price adjustments increased profit significantly while not only retaining but also improving revenue, demonstrating margin improvements through data-driven decisions.
 
-## Business Problem
+## 2) Tools Used
+
+- Microsoft Excel
+- Pivot Tables, Helper Tables
+- SUMIFS, COUNTIFS
+- XLOOKUP
+- INDEX-MATCH
+- KPI Dashboard Modeling
+- Power Query for filtering
+
+## 3) Business Problem
 
 The primary objective of this project was to evaluate overall business performance and identify opportunities to improve profitability using transactional sales data.
 
@@ -20,7 +30,7 @@ The primary objective of this project was to evaluate overall business performan
 
 How can we **increase profitability** without negatively impacting revenue?
 
-## Dataset Overview
+## 4) Dataset Overview
 
 The dataset consists of three primary tables:
 
@@ -41,7 +51,7 @@ The product portfolio included **four coffee types** offered in multiple roast p
 The dataset contains approximately 1,000 transactional records and was used to model revenue performance, customer behavior, and product margin dynamics.
 
 
-## Data Preparation
+## 5) Data Preparation
 
 Before analysis, the raw datasets were **cleaned**, **structured**, and **transformed** into an **analysis-ready model**.
 
@@ -56,7 +66,7 @@ Key preparation steps included:
 
 The goal of this stage was to ensure data integrity and create a structured foundation for profitability and portfolio analysis.
 
-## Exploratory Analysis
+## 6) Exploratory Analysis
 
 After preparing the dataset, **exploratory analysis** was conducted to **understand baseline business performance**.
 
@@ -70,7 +80,7 @@ Key areas analyzed:
 
 
 
-## Product Profitability Analysis
+## 7) Product Profitability Analysis
 
 To improve profitability, products were evaluated based on two primary factors:
 
@@ -88,7 +98,7 @@ This segmentation allowed for targeted strategic decisions rather than broad, un
 
 **The analysis revealed that a portion of the product portfolio was contributing minimal profit while occupying operational capacity.**
 
-## Optimization Strategy
+## 8) Optimization Strategy
 
 Based on the segmentation analysis, **two strategic actions** were tested:
 
@@ -106,7 +116,7 @@ This scenario analysis was modeled directly within Excel to measure financial im
 
 
 
-## Quantified Impact
+## 9) Quantified Impact
 ### Before Optimization
 
 - Revenue (YTD): **$13,947**
@@ -125,7 +135,7 @@ This scenario analysis was modeled directly within Excel to measure financial im
 - **Margin improved** by **1.6%**
 - **Revenue retained** at **103.28%**
 
-## Dashboard Overview
+## 10) Dashboard Overview
 
 An interactive **Excel dashboard was built** to present baseline performance, product segmentation, and optimization impact in a structured flow.
 
@@ -139,7 +149,7 @@ The **dashboard includes**:
 This structure connects business performance directly to strategic decisions and measurable outcomes.
 
 
-## Key Insights & Recommendations
+## 11) Key Insights & Recommendations
 
 - **Profit growth can be achieved** through **product mix optimization**, not just higher sales volume
 - **Removing weak products** improves portfolio efficiency
@@ -148,12 +158,4 @@ This structure connects business performance directly to strategic decisions and
 - Data-driven SKU rationalization **strengthens long-term profitability**
 
 
-## Tools Used
 
-- Microsoft Excel
-- Pivot Tables, Helper Tables
-- SUMIFS, COUNTIFS
-- XLOOKUP
-- INDEX-MATCH
-- KPI Dashboard Modeling
-- Power Query for filtering
